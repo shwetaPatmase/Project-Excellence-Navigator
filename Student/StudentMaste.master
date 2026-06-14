@@ -1,0 +1,206 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="StudentMaste.master.cs" Inherits="Student_StudentMaster" %>
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+<title>Student</title>
+<link rel="icon" href="../favicon.ico" type="image/x-icon"><!-- Favicon-->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" type="text/css">
+<link href="../assets/plugins/morrisjs/morris.css" rel="stylesheet" />
+<!-- Custom Css -->
+<link href="../assets/css/main.css" rel="stylesheet">
+
+<link href="../assets/css/themes/all-themes.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    
+	<link rel="stylesheet" type="text/css" href="../engine1/style.css" />
+	<script type="text/javascript" src="../engine1/jquery.js"></script>
+	
+
+</head>
+
+<body class="theme-cyan">
+<!-- Page Loader -->
+<div class="page-loader-wrapper">
+    <div class="loader">
+        <div class="preloader">
+            <div class="spinner-layer pl-cyan">
+                <div class="circle-clipper left">
+                    <div class="circle"></div>
+                </div>
+                <div class="circle-clipper right">
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </div>
+        <p>Please wait...</p>
+    </div>
+</div>
+<!-- #END# Page Loader --> 
+<!-- Overlay For Sidebars -->
+<div class="overlay"></div>
+<!-- #END# Overlay For Sidebars --> 
+
+<div id="morphsearch" class="morphsearch">
+    <form class="morphsearch-form">
+        <div class="form-group m-0">
+           
+            <button class="morphsearch-submit" type="submit">Search</button>
+        </div>
+    </form>
+   
+    <!-- /morphsearch-content --> 
+    <span class="morphsearch-close"></span> </div>
+<!-- Top Bar -->
+<nav class="navbar clearHeader">
+    <div class="container-fluid">
+        <div class="navbar-header"> <a href="javascript:void(0);" class="bars"></a> <a class="navbar-brand" href="#">
+            <asp:Label ID="Label1" runat="server" Text="------"></asp:Label>                                               </a> </div>
+        <ul class="nav navbar-nav navbar-right">
+            <!-- Notifications -->
+           
+            <!-- #END# Notifications --> 
+            <!-- Tasks -->
+          
+            <!-- #END# Tasks -->
+
+
+            <li>
+                
+            <a href="../Default.aspx" class="js-right-sidebar" data-close="true">LogOut  <i class="zmdi zmdi-settings"></i></a></li>
+        </ul>
+    </div>
+</nav>
+<!-- #Top Bar -->
+<section> 
+    <!-- Left Sidebar -->
+    <aside id="leftsidebar" class="sidebar"> 
+        <!-- User Info -->
+        <div class="user-info">
+            <div class="admin-image"> <img src="../Images/studimage.png" alt=""> </div>
+            <div class="admin-action-info"> 
+                <h4>Welcome</h4>
+                
+            </div>
+           <div class="quick-stats">
+                <!--<h4>Ms. Yogita Kharche</h4> -->
+                
+            </div>
+        </div>
+        <!-- #User Info --> 
+        <!-- Menu -->
+        <div class="menu">
+            <ul class="list">
+                <li class="header">MAIN NAVIGATION</li>
+                <li class="active open"><a href="StudentDefault.aspx"><i class="zmdi zmdi-home"></i><span>Student Dashboard</span></a></li>                                               
+                
+                <li><a href="PersonalProfile.aspx"><i class="zmdi zmdi-alarm "></i><span>Personal Info</span></a></li>
+                <li><a href="Upload.aspx"><i class="zmdi zmdi-android"></i><span>Upload Title</span></a></li>
+                  <li><a href="Upload_Document.aspx"><i class="zmdi zmdi-car-taxi "></i><span>Upload Document</span></a></li>
+                <li><a href="View_Group.aspx"><i class="zmdi zmdi-apps"></i><span>View Group</span></a></li>
+                  <li><a href="crate_group.aspx"><i class="zmdi zmdi-balance"></i><span>Create Group</span></a></li>
+                   
+                 <li><a href="Add_Student_group.aspx"><i class="zmdi zmdi-car-taxi "></i><span>Add Student </span></a></li>
+                   
+                 <li><a href="View_Schedule.aspx"><i class="zmdi zmdi-car-taxi "></i><span>View Schedule </span></a></li>
+               
+              
+            </ul>
+        </div>
+        <!-- #Menu -->
+    </aside>
+    <!-- #END# Left Sidebar --> 
+    <!-- Right Sidebar -->
+   
+    <!-- #END# Right Sidebar --> 
+</section>
+
+<section class="content home">
+    <div class="container-fluid">
+        <div class="block-header">
+            <h3>
+                Welcome To Student Section    
+               </h3>
+            
+        </div>
+        
+        <div class="row clearfix">
+            <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+                <div class="info-box-4 hover-zoom-effect">
+                    <div class="icon"> <i class="zmdi zmdi-account col-blue"></i> </div>
+                    <div class="content">
+                        <h3><a href="PersonalProfile.aspx">Personal Info</a></h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+                <div class="info-box-4 hover-zoom-effect">
+                    <div class="icon"> <i class="zmdi zmdi-account col-green"></i> </div>
+                    <div class="content">
+                         <h3><a href="Upload.aspx">Upload Title</a></h3>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+                <div class="info-box-4 hover-zoom-effect">
+                    <div class="icon"> <i class="zmdi zmdi-bug col-blush"></i> </div>
+                    <div class="content">
+                        <h3><a href="ViewStaff.aspx">View Guide</a></h3>
+                    </div>
+                </div>
+            </div>
+
+
+             <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+                <div class="info-box-4 hover-zoom-effect">
+                    <div class="icon"> <i class="zmdi zmdi-account col-green"></i> </div>
+                    <div class="content">
+                         <h3><a href="Upload_Document.aspx">Upload Document</a></h3>
+                    </div>
+                </div>
+            </div>
+            
+
+        </div>
+
+
+
+
+
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+
+
+
+        </asp:ContentPlaceHolder>
+       
+	</div>
+</section>
+
+<div class="color-bg"></div>
+
+<!-- Jquery Core Js --> 
+<script src="../assets/bundles/libscripts.bundle.js"></script> <!-- Lib Scripts Plugin Js --> 
+<script src="../assets/bundles/vendorscripts.bundle.js"></script> <!-- Lib Scripts Plugin Js --> 
+
+<script src="../assets/plugins/jquery-sparkline/jquery.sparkline.min.js"></script> <!-- Sparkline Plugin Js -->
+<script src="../assets/plugins/chartjs/Chart.bundle.min.js"></script> <!-- Chart Plugins Js --> 
+
+<script src="../assets/bundles/mainscripts.bundle.js"></script><!-- Custom Js --> 
+<script src="../assets/js/pages/charts/sparkline.min.js"></script> 
+<script src="../assets/js/pages/charts/chartjs.min.js"></script>
+
+<script src="../assets/js/pages/index.js"></script>
+</body>
+
+<!-- Mirrored from thememakker.com/swift/hospital/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 26 Feb 2017 17:10:13 GMT -->
+</html>

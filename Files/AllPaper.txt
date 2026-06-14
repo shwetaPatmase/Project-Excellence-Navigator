@@ -1,0 +1,8 @@
+1.2 Problem Statement 
+  
+  
+ In today's digital age, the need for secure file storage solutions has become paramount. With the increasing amount of sensitive information being transmitted and stored digitally, ensuring the confidentiality, integrity, and authenticity of data has become a critical concern for individuals and organizations alike. Traditional encryption techniques offer a level of security, but they may not always be sufficient to withstand sophisticated cyber threats. 
+  
+ The problem lies in finding an efficient and robust solution for secure file storage that addresses the shortcomings of conventional encryption methods. While symmetric encryption algorithms offer speed and efficiency in encrypting large volumes of data, they face challenges related to key management and distribution. On the other hand, asymmetric encryption techniques provide a solution to key management issues but are slower and less efficient for encrypting large files. 
+  
+ Online File Sharing is practice of sharing files among different users across the internet. Common forms of file sharing are FTP (File Transfer Protocol) model and P2P (Peer-to-Peer) file sharing network. Another common form of sharing files over the internet is for a user to upload files to a website and allow other users to download them from the website. There are a lot of issues to consider when developing such a website.
